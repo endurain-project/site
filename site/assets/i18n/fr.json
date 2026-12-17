@@ -50,19 +50,6 @@
     "c3t": "Ouvert, pour de vrai",
     "c3b": "AGPL-3.0 et développé au grand jour sur GitHub. Lisez le code, ouvrez un ticket ou proposez une pull request."
   },
-  "status": {
-    "label": "État du projet, depuis le 23 mai 2026",
-    "heading": "Les nouvelles fonctionnalités sont en pause pour un moment",
-    "text": "Endurain a grandi plus vite que ses fondations. Pour l'instant, le travail porte donc sur la partie la moins glamour : des frontières de modules plus nettes, des tâches en arrière-plan plus prévisibles, plus de tests et des versions plus sûres. Les corrections de bugs, les correctifs de sécurité, la doc et les traductions continuent comme d'habitude.",
-    "aside": "Pas de date de fin, parce que, bon, la vie, quoi. Les points d'étape sont publiés sur le blog.",
-    "ctaWhy": "Pourquoi ce gel",
-    "ctaBlog": "Points d'étape",
-    "stillT": "Ce qui continue",
-    "l1": "Corrections de sécurité et de bugs",
-    "l2": "Refactorisations et fiabilité",
-    "l3": "Documentation et traductions",
-    "l4": "Tests et renforcement de la CI"
-  },
   "features": {
     "heading": "Ce qu'il fait",
     "intro": "Un journal d'entraînement complet, avec les intégrations qu'on attend des grandes plateformes, qui tourne sur votre propre matériel.",

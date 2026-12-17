@@ -50,19 +50,6 @@
     "c3t": "Zares odprto",
     "c3b": "AGPL-3.0 in razvito javno na GitHubu. Preberite kodo, prijavite težavo ali pošljite pull request."
   },
-  "status": {
-    "label": "Stanje projekta, od 23. maja 2026",
-    "heading": "Nove funkcije za nekaj časa počakajo",
-    "text": "Endurain je zrasel hitreje kot njegovi temelji. Zato gre zdaj delo v manj bleščeče reči: jasnejše meje modulov, bolj predvidljiva opravila v ozadju, več testov in varnejše izdaje. Popravki napak, varnostni popravki, dokumentacija in prevodi tečejo kot običajno.",
-    "aside": "Končnega datuma ni, ker, no ja, je tu še življenje. Novice o napredku bodo na blogu.",
-    "ctaWhy": "Zakaj zamrznitev",
-    "ctaBlog": "Novice o napredku",
-    "stillT": "Še vedno teče",
-    "l1": "Popravki varnosti in napak",
-    "l2": "Preoblikovanja in zanesljivost",
-    "l3": "Dokumentacija in prevodi",
-    "l4": "Testi in utrjevanje CI"
-  },
   "features": {
     "heading": "Kaj zna",
     "intro": "Popoln dnevnik treningov z integracijami, kot jih pričakujete od velikih platform, ki teče na strojni opremi v vaši lasti.",

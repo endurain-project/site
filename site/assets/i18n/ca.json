@@ -50,19 +50,6 @@
     "c3t": "Obert, de debò",
     "c3b": "AGPL-3.0 i desenvolupat obertament a GitHub. Llegeix el codi, obre una incidència o envia una pull request."
   },
-  "status": {
-    "label": "Estat del projecte, des del 23 de maig de 2026",
-    "heading": "Les funcions noves queden en pausa una temporada",
-    "text": "Endurain ha crescut més de pressa que els seus fonaments. Així que, de moment, la feina va a la part menys lluïda: límits de mòduls més clars, tasques en segon pla més previsibles, més proves i versions més segures. Les correccions d'errors, els pedaços de seguretat, la documentació i les traduccions continuen com sempre.",
-    "aside": "No hi ha data de final perquè, bé, també hi ha vida. Els avenços es publiquen al blog.",
-    "ctaWhy": "Per què la pausa",
-    "ctaBlog": "Avenços del projecte",
-    "stillT": "El que continua",
-    "l1": "Correccions de seguretat i errors",
-    "l2": "Refactoritzacions i fiabilitat",
-    "l3": "Documentació i traduccions",
-    "l4": "Proves i enfortiment de la CI"
-  },
   "features": {
     "heading": "Què fa",
     "intro": "Un registre d'entrenament complet amb les integracions que esperaries de les grans plataformes, funcionant en maquinari que és teu.",

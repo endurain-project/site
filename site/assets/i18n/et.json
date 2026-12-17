@@ -50,19 +50,6 @@
     "c3t": "Päriselt avatud",
     "c3b": "AGPL-3.0 litsents ja avalik arendus GitHubis. Loe koodi, ava probleemiteade või saada pull request."
   },
-  "status": {
-    "label": "Projekti olek alates 23. maist 2026",
-    "heading": "Uued funktsioonid on mõneks ajaks ootel",
-    "text": "Endurain kasvas kiiremini kui tema vundament. Seepärast läheb töö praegu vähem säravatesse, aga vajalikesse asjadesse: selgemad moodulite piirid, ettearvatavamad taustatööd, rohkem teste ja turvalisemad väljalasked. Veaparandused, turvapaigad, dokumentatsioon ja tõlked jätkuvad nagu tavaliselt.",
-    "aside": "Lõppkuupäeva pole, sest noh, elu on ka olemas. Arenguuudised tulevad blogisse.",
-    "ctaWhy": "Miks külmutamine",
-    "ctaBlog": "Arenguuudised",
-    "stillT": "Käib edasi",
-    "l1": "Turva- ja veaparandused",
-    "l2": "Refaktoreerimised ja töökindlus",
-    "l3": "Dokumentatsioon ja tõlked",
-    "l4": "Testid ja CI tugevdamine"
-  },
   "features": {
     "heading": "Mida see teeb",
     "intro": "Täielik treeningupäevik integratsioonidega, mida suurtelt platvormidelt ootaksid, ja seda sinu enda riistvaral.",

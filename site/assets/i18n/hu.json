@@ -50,19 +50,6 @@
     "c3t": "Tényleg nyílt",
     "c3b": "AGPL-3.0, és nyilvánosan fejlesztve a GitHuben. Olvasd el a kódot, jelents hibát, vagy küldj pull requestet."
   },
-  "status": {
-    "label": "A projekt állapota 2026. május 23. óta",
-    "heading": "Az új funkciók egy ideig várnak",
-    "text": "Az Endurain gyorsabban nőtt, mint az alapjai. Ezért most a munka a kevésbé látványos részekre megy: tisztább modulhatárok, kiszámíthatóbb háttérfolyamatok, több teszt és biztonságosabb kiadások. A hibajavítások, a biztonsági javítások, a dokumentáció és a fordítások a szokásos módon folytatódnak.",
-    "aside": "Határidő nincs, mert hát, élet is van. A haladásról a blogon számolok be.",
-    "ctaWhy": "Miért a befagyasztás",
-    "ctaBlog": "Hírek a haladásról",
-    "stillT": "Ami megy tovább",
-    "l1": "Biztonsági és hibajavítások",
-    "l2": "Refaktorálások és megbízhatóság",
-    "l3": "Dokumentáció és fordítások",
-    "l4": "Tesztek és a CI megerősítése"
-  },
   "features": {
     "heading": "Mit tud",
     "intro": "Teljes edzésnapló a nagy platformoktól megszokott integrációkkal, a saját hardvereden.",

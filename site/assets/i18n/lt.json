@@ -50,19 +50,6 @@
     "c3t": "Tikrai atviras",
     "c3b": "AGPL-3.0 licencija ir viešas kūrimas GitHub platformoje. Skaitykite kodą, praneškite apie problemą arba atsiųskite pull request."
   },
-  "status": {
-    "label": "Projekto būsena nuo 2026 m. gegužės 23 d.",
-    "heading": "Naujos funkcijos kuriam laikui atidėtos",
-    "text": "Endurain augo greičiau nei jo pamatai. Todėl kol kas darbas skiriamas neblizgančioms, bet svarbioms dalims: aiškesnėms modulių riboms, labiau nuspėjamoms foninėms užduotims, gausesniems testams ir saugesnėms laidoms. Klaidų taisymai, saugumo pataisos, dokumentacija ir vertimai tęsiami kaip įprasta.",
-    "aside": "Pabaigos datos nėra, nes, na, juk yra ir gyvenimas. Naujienos apie pažangą skelbiamos tinklaraštyje.",
-    "ctaWhy": "Kodėl įšaldymas",
-    "ctaBlog": "Pažangos naujienos",
-    "stillT": "Vis dar vyksta",
-    "l1": "Saugumo ir klaidų taisymai",
-    "l2": "Pertvarkymai ir patikimumas",
-    "l3": "Dokumentacija ir vertimai",
-    "l4": "Testai ir CI stiprinimas"
-  },
   "features": {
     "heading": "Ką jis moka",
     "intro": "Išsamus treniruočių žurnalas su integracijomis, kurių tikėtumėtės iš didžiųjų platformų, veikiantis jūsų pačių aparatinėje įrangoje.",
