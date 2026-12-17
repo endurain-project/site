@@ -50,19 +50,6 @@
     "c3t": "Atvērts pa īstam",
     "c3b": "AGPL-3.0 un publiska izstrāde vietnē GitHub. Lasiet kodu, ziņojiet par problēmu vai nosūtiet pull request."
   },
-  "status": {
-    "label": "Projekta statuss kopš 2026. gada 23. maija",
-    "heading": "Jaunas funkcijas uz laiku atliktas",
-    "text": "Endurain auga ātrāk nekā tā pamati. Tāpēc pagaidām darbs tiek ieguldīts mazāk spožajās, bet svarīgajās lietās: skaidrākas moduļu robežas, paredzamāki fona darbi, vairāk testu un drošāki laidieni. Kļūdu labojumi, drošības ielāpi, dokumentācija un tulkojumi turpinās kā parasti.",
-    "aside": "Beigu datuma nav, jo, nu, ir taču arī dzīve. Jaunumi par progresu parādās blogā.",
-    "ctaWhy": "Kāpēc iesaldēšana",
-    "ctaBlog": "Progresa jaunumi",
-    "stillT": "Joprojām notiek",
-    "l1": "Drošības un kļūdu labojumi",
-    "l2": "Pārstrukturēšana un uzticamība",
-    "l3": "Dokumentācija un tulkojumi",
-    "l4": "Testi un CI nostiprināšana"
-  },
   "features": {
     "heading": "Ko tas dara",
     "intro": "Pilnvērtīgs treniņu žurnāls ar integrācijām, kādas gaidītu no lielajām platformām, un tas darbojas uz jums piederošas aparatūras.",

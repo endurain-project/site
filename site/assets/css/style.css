@@ -875,84 +875,6 @@ html.dark .v-elev {
   font-size: 0.97rem;
 }
 
-/* ----------------------------- Status ----------------------------------- */
-.status-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
-  gap: clamp(32px, 6vw, 80px);
-  align-items: center;
-}
-.status-copy > p:not(.label) {
-  color: var(--muted);
-  margin-top: 16px;
-}
-.status-copy .status-aside {
-  font-style: italic;
-}
-.live-dot {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: var(--effort);
-  box-shadow: 0 0 0 0 color-mix(in srgb, var(--effort) 55%, transparent);
-  animation: live-pulse 2s ease-out infinite;
-}
-@keyframes live-pulse {
-  0% {
-    box-shadow: 0 0 0 0 color-mix(in srgb, var(--effort) 55%, transparent);
-  }
-  70%,
-  100% {
-    box-shadow: 0 0 0 8px color-mix(in srgb, var(--effort) 0%, transparent);
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  .live-dot {
-    animation: none;
-    box-shadow: 0 0 0 4px color-mix(in srgb, var(--effort) 22%, transparent);
-  }
-}
-.label-live::before {
-  display: none;
-}
-.status-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px 28px;
-  margin-top: 26px;
-}
-.still {
-  padding: 26px 28px;
-  border: 1px dashed var(--border-strong);
-  border-radius: var(--r-card);
-}
-.still h3 {
-  font-family: var(--font-mono);
-  font-size: 0.76rem;
-  font-weight: 500;
-  letter-spacing: 0.02em;
-  color: var(--muted);
-  margin-bottom: 16px;
-}
-.still ul {
-  list-style: none;
-  padding: 0;
-  display: grid;
-  gap: 12px;
-}
-.still li {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  font-weight: 500;
-}
-.icon.ok {
-  color: var(--brand-ink);
-  stroke-width: 3;
-  width: 18px;
-  height: 18px;
-}
-
 /* ----------------------------- Features --------------------------------- */
 .spotlight {
   display: grid;
@@ -1667,7 +1589,6 @@ details:not([open]) > .code-bar .code-toggle > span:nth-child(2) {
 @media (max-width: 960px) {
   .hero-grid,
   .why-grid,
-  .status-grid,
   .spotlight,
   .self-grid,
   .newsletter-card,

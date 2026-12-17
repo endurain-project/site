@@ -50,19 +50,6 @@
     "c3t": "Gerçekten açık",
     "c3b": "AGPL-3.0 lisanslı ve GitHub'da herkesin gözü önünde geliştiriliyor. Kodu okuyun, bir sorun bildirin veya bir pull request gönderin."
   },
-  "status": {
-    "label": "Projenin durumu, 23 Mayıs 2026'dan beri",
-    "heading": "Yeni özellikler bir süre beklemede",
-    "text": "Endurain, temellerinden daha hızlı büyüdü. Bu yüzden şimdilik emek, göze pek görünmeyen ama önemli kısımlara gidiyor: daha net modül sınırları, daha öngörülebilir arka plan işleri, daha fazla test ve daha güvenli sürümler. Hata düzeltmeleri, güvenlik yamaları, belgeler ve çeviriler her zamanki gibi devam ediyor.",
-    "aside": "Bitiş tarihi yok, çünkü, eh, hayat işte. İlerleme notları blogda.",
-    "ctaWhy": "Neden donduruldu",
-    "ctaBlog": "İlerleme notları",
-    "stillT": "Devam edenler",
-    "l1": "Güvenlik ve hata düzeltmeleri",
-    "l2": "Yeniden düzenlemeler ve güvenilirlik",
-    "l3": "Belgeler ve çeviriler",
-    "l4": "Testler ve CI güçlendirmesi"
-  },
   "features": {
     "heading": "Neler yapıyor",
     "intro": "Büyük platformlardan beklediğiniz entegrasyonlarla eksiksiz bir antrenman günlüğü, üstelik kendi donanımınızda.",

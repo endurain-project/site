@@ -50,19 +50,6 @@
     "c3t": "Oikeasti avoin",
     "c3b": "AGPL-3.0-lisensoitu ja kehitetty avoimesti GitHubissa. Lue koodi, avaa issue tai lähetä pull request."
   },
-  "status": {
-    "label": "Projektin tila 23. toukokuuta 2026 alkaen",
-    "heading": "Uudet ominaisuudet ovat hetken jäissä",
-    "text": "Endurain kasvoi nopeammin kuin sen perustukset. Siksi työ menee nyt vähemmän hohdokkaisiin asioihin: selkeämpiin moduulirajoihin, ennustettavampiin taustatöihin, lisätesteihin ja turvallisempiin julkaisuihin. Virheenkorjaukset, tietoturvapaikat, dokumentaatio ja käännökset jatkuvat normaalisti.",
-    "aside": "Päättymispäivää ei ole, koska, no, elämää on muuallakin. Edistymisestä kerrotaan blogissa.",
-    "ctaWhy": "Miksi jäädytys",
-    "ctaBlog": "Edistymispäivitykset",
-    "stillT": "Jatkuu edelleen",
-    "l1": "Tietoturva- ja virhekorjaukset",
-    "l2": "Refaktoroinnit ja luotettavuus",
-    "l3": "Dokumentaatio ja käännökset",
-    "l4": "Testit ja CI:n vahvistaminen"
-  },
   "features": {
     "heading": "Mitä se tekee",
     "intro": "Täydellinen harjoituspäiväkirja niillä integraatioilla, joita suurilta alustoilta odottaisit, omalla raudallasi.",
